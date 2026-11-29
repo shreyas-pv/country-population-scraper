@@ -46,7 +46,7 @@ The scraper extracts the information available in the population table, includin
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/shreyas-pv/country-population-scraper.git
 ```
 
 ### 2. Navigate to the Project Folder
